@@ -1,0 +1,13 @@
+# Python & Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# OSMnx / HTTP cache & cloned upstream dependency
+cache/
+gym-pybullet-drones/
+
+# Exclude previous simulation videos (keep only city_drone_demo.mp4)
+drone_demo.mp4
+city_drone_demo_1.mp4
